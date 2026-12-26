@@ -1,3 +1,5 @@
+![jwt-auditor, by Hosam Dyab](docs/banner.webp)
+
 # jwt-auditor
 
 [![CI](https://github.com/HosamDyab/jwt-auditor/actions/workflows/ci.yml/badge.svg)](https://github.com/HosamDyab/jwt-auditor/actions/workflows/ci.yml)
@@ -65,6 +67,10 @@ Options: `--wordlist FILE` tests more secrets, `--json` prints machine-readable 
 ## Limits
 
 A token shows how it was issued, not how the server verifies it. Whether a server accepts `none` or an expired token has to be tested on the application itself, with permission. RSA, ECDSA and EdDSA signatures are not verified, and encrypted tokens (JWE) are not supported.
+
+## Tests
+
+![Test run of jwt-auditor, shortened](docs/tests.webp)
 
 ## Development
 
