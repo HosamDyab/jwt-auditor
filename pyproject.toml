@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jwt-auditor"
+description = "Offline auditor for JSON Web Tokens"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Hosam Dyab" }]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+jwt-auditor = "jwt_auditor.cli:main"
+
+[tool.setuptools]
+packages = ["jwt_auditor"]
+
+[tool.setuptools.dynamic]
+version = { attr = "jwt_auditor.__version__" }
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
