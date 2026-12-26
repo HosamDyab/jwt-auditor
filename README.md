@@ -4,6 +4,8 @@
 
 Reviews a JSON Web Token for the mistakes that lead to authentication bypass: missing signatures, guessable HMAC keys, risky header fields, tokens that never expire and secrets stored in the payload. It works fully offline and has no dependencies.
 
+![jwt-auditor running in a terminal](docs/screenshot.webp)
+
 ## Install and run
 
 ```bash
